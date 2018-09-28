@@ -1,7 +1,11 @@
-### Sidebar
 
-[EnumType](https://github.com/phenax/enum-fp/wiki/01.-EnumType)
+**[Getting Started](https://github.com/phenax/enum-fp/wiki)**
 
-[React Reducer Component](https://github.com/phenax/enum-fp/wiki/02.-Reducer-Component-in-React)
+**[EnumType](https://github.com/phenax/enum-fp/wiki/EnumType)**
+
+**[SubType instance](https://github.com/phenax/enum-fp/wiki/EnumType)**
+
+**[React Reducer Component](https://github.com/phenax/enum-fp/wiki/Reducer-Component-in-React)**
+
 
 
