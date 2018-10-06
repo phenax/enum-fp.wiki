@@ -2,6 +2,11 @@ To create an enum instance using the EnumType constructor
 
 ```js
 const Type = EnumType([ 'SubType1', 'SubType2', 'SubType3' ]);
+
+const Maybe = EnumType({
+    Just: [ 'value' ],
+    Nothing: [],
+});
 ```
 
 You can also specify and document the number of arguments for the constructor
